@@ -128,14 +128,3 @@ export interface Testimonial {
   note: string;
   tag: string;
 }
-
-export interface ConciergeService {
-  id: string;
-  number: string;
-  category: string;
-  title: string;
-  summary: string;
-  items: string[];
-  icon: 'arrival' | 'sea' | 'stays' | 'fleet' | 'experiences' | 'dining';
-  inquiryLabel: string;
-}

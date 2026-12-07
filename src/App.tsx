@@ -8,7 +8,6 @@ import Experiences from './components/Experiences';
 import Packages from './components/Packages';
 import YourRide from './components/YourRide';
 import WhyBookWithUs from './components/WhyBookWithUs';
-import ConciergeServices from './components/ConciergeServices';
 import About from './components/About';
 import Faq from './components/Faq';
 import FinalCTA from './components/FinalCTA';
@@ -257,11 +256,6 @@ export default function App() {
           onContinueToPlan={(vehicle) =>
             handleOpenPlanModal(undefined, undefined, vehicle || selectedVehicle || undefined)
           }
-        />
-
-        {/* One-Stop Travel Concierge Services */}
-        <ConciergeServices
-          onRequestConcierge={(serviceLabel) => handleOpenPlanModal(undefined, serviceLabel)}
         />
 
         {/* Dedicated Editorial About FIRST-LOP Section */}
