@@ -66,7 +66,6 @@ export default function Footer({ onOpenPlanModal }: FooterProps) {
     { label: 'Experiences', action: () => scrollToSection('experiences') },
     { label: 'Journeys', action: () => scrollToSection('packages') },
     { label: 'Your Ride', action: () => scrollToSection('your-ride') },
-    { label: 'Concierge', action: () => scrollToSection('concierge') },
     { label: 'About Us', action: () => scrollToSection('about') },
   ];
 

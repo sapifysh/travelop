@@ -1,4 +1,4 @@
-import { Destination, Experience, TravelPackage, GalleryItem, Testimonial, ConciergeService } from '../types';
+import { Destination, Experience, TravelPackage, GalleryItem, Testimonial } from '../types';
 import mandalikaCircuitImage from '../assets/images/mandalika_circuit_aerial_1788474583616.jpg';
 import tanjungAanBeachImage from '../assets/images/tanjung_aan_beach_1788474598205.jpg';
 import expIslandEscapesImage from '../assets/images/exp_island_escapes.jpg';
@@ -554,92 +554,5 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Travelers',
     image: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85',
     span: 'col-span-12 md:col-span-6 row-span-1',
-  },
-];
-
-export const CONCIERGE_SERVICES: ConciergeService[] = [
-  {
-    id: 'arrival-transfers',
-    number: '01',
-    category: 'ARRIVAL & TRANSFERS',
-    title: 'Airport Pickup & Island Transfers',
-    summary: 'Step off the plane or boat with someone already waiting—flight-tracked, unhurried, and door to door.',
-    items: [
-      'Lombok Airport (LOP) name-board meet & luggage care',
-      'Direct private transfers to Kuta, Senggigi & harbours',
-      'Optional scenic stops on the way to check-in',
-    ],
-    icon: 'arrival',
-    inquiryLabel: 'Concierge: Airport Pickup & Transfers',
-  },
-  {
-    id: 'sea-crossings',
-    number: '02',
-    category: 'SEA & ISLAND CROSSINGS',
-    title: 'Fast Boats & Private Charters',
-    summary: 'Seamless ocean logistics between Bali, Lombok, and the Gili Islands without harbour guesswork.',
-    items: [
-      'Private speedboat charters from Teluk Nare',
-      'Bali–Lombok / Gili fast boat ticket coordination',
-      'Private harbour pickup matched to boat arrival',
-    ],
-    icon: 'sea',
-    inquiryLabel: 'Concierge: Fast Boats & Private Charters',
-  },
-  {
-    id: 'stays-villas',
-    number: '03',
-    category: 'STAYS & VILLA CURATION',
-    title: 'Resorts, Villas & Boutique Stays',
-    summary: 'Honest local recommendations and coordinated bookings across the south coast, cliffs, and Gilis.',
-    items: [
-      'Handpicked 4–5 star beachfront resorts & private villas',
-      'Multi-stop stay splits (Kuta + Gili + Malimbu)',
-      'Honeymoon, family, and group-friendly room matching',
-    ],
-    icon: 'stays',
-    inquiryLabel: 'Concierge: Stays & Villa Curation',
-  },
-  {
-    id: 'private-chauffeur',
-    number: '04',
-    category: 'PRIVATE CHAUFFEUR & FLEET',
-    title: 'Dedicated Car & Local Driver',
-    summary: '15 private air-conditioned vehicles ready on island—from compact city cars to our signature Toyota Alphard.',
-    items: [
-      'English-speaking local drivers who know back roads',
-      'Fuel for your planned itinerary & parking included',
-      'Flexible daily schedule up to 10–12 hours',
-    ],
-    icon: 'fleet',
-    inquiryLabel: 'Concierge: Private Chauffeur & Fleet',
-  },
-  {
-    id: 'experiences-permits',
-    number: '05',
-    category: 'EXPERIENCES & PERMITS',
-    title: 'Surf, Diving, Rinjani & Culture',
-    summary: 'Everything on the ground arranged properly with licensed guides, coaches, and local community hosts.',
-    items: [
-      'Mount Rinjani park permits, guides & full porter camp',
-      'Private surf coaching & Gerupuk boat access',
-      'Gili turtle-reef snorkel boats & Sasak village visits',
-    ],
-    icon: 'experiences',
-    inquiryLabel: 'Concierge: Experiences & Permits',
-  },
-  {
-    id: 'dining-special-moments',
-    number: '06',
-    category: 'DINING & SPECIAL MOMENTS',
-    title: 'Tables, Spa & Custom Setups',
-    summary: 'The thoughtful details that turn a well-organized trip into something memorable.',
-    items: [
-      'Beachfront restaurant & sunset viewpoint reservations',
-      'Private cliffside dining, proposals & celebrations',
-      'In-villa spa bookings & live WhatsApp island support',
-    ],
-    icon: 'dining',
-    inquiryLabel: 'Concierge: Dining, Spa & Special Moments',
   },
 ];

@@ -97,14 +97,6 @@ export default function Navbar({ onOpenPlanModal }: NavbarProps) {
             </button>
             <button
               type="button"
-              onClick={() => scrollToSection('concierge')}
-              id="nav-link-concierge"
-              className="text-[#F6F5EE]/85 hover:text-[#FFFFFF] transition-colors duration-150 cursor-pointer drop-shadow-[0_1px_3px_rgba(0,0,0,0.35)]"
-            >
-              Concierge
-            </button>
-            <button
-              type="button"
               onClick={() => scrollToSection('about')}
               id="nav-link-about"
               className="text-[#F6F5EE]/85 hover:text-[#FFFFFF] transition-colors duration-150 cursor-pointer drop-shadow-[0_1px_3px_rgba(0,0,0,0.35)]"
@@ -186,13 +178,6 @@ export default function Navbar({ onOpenPlanModal }: NavbarProps) {
                   className="text-left py-2 hover:text-[#F4C95D] transition-colors cursor-pointer"
                 >
                   Your Ride
-                </button>
-                <button
-                  type="button"
-                  onClick={() => scrollToSection('concierge')}
-                  className="text-left py-2 hover:text-[#F4C95D] transition-colors cursor-pointer"
-                >
-                  Concierge Services
                 </button>
                 <button
                   type="button"
